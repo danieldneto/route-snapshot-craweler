@@ -1,0 +1,8 @@
+# Primeira linha: URL da tela de login do sistema
+https://app.exemplo.com/login
+
+# Demais linhas: rotas que serão capturadas após o login manual
+https://app.exemplo.com/dashboard
+https://app.exemplo.com/pedidos
+https://app.exemplo.com/relatorios?periodo=mensal
+https://app.exemplo.com/configuracoes
